@@ -38,8 +38,8 @@ Analizador léxico para scripts de **GDScript** (el lenguaje del motor de videoj
 ## Instalación
 
 ```bash
-git clone https://github.com/SantiagoSierraA/Lexer-GDScript-PLY.git
-cd Lexer-GDScript-PLY
+git clone https://github.com/SantiagoSierraA/lexer-gdscript.git
+cd lexer-gdscript
 pip install -r requirements.txt     # o: python -m pip install -r requirements.txt
 ```
 
@@ -99,7 +99,7 @@ El resultado es la página de la imagen superior. Su tabla de métricas se lee a
 ## Estructura del proyecto
 
 ```text
-Lexer-GDScript-PLY/
+lexer-gdscript/
 ├── lexer.py           # Reglas del lexer (PLY) y función tokenize()
 ├── main.py            # Genera el HTML coloreado y la tabla de métricas
 ├── requirements.txt   # Dependencia: ply
